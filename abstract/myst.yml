@@ -1,0 +1,49 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: ubcgif-2026-heagy-oldenburg-emiw
+  title: Upscaling magnetic permeability of steel-cased wells
+  description: Extended abstract presented at the 27th Electromagnetic Induction Workshop (EMIW)
+  authors:
+    - name: Lindsey J. Heagy
+      email: lheagy@eoas.ubc.ca
+      corresponding: true
+      orcid: 0000-0002-1551-5926
+      affiliation:
+        id: ubc
+        name: Department of Earth, Ocean and Atmospheric Sciences, University of British Columbia, Vancouver, British Columbia
+    - name: Douglas W. Oldenburg
+      email: doug@eos.ubc.ca
+      orcid: 0000-0002-4327-2124
+      affiliation: ubc
+  # doi: DOI
+  # arxiv: ARXIV-ID
+  github: https://github.com/ubcgif/2026-heagy-oldenburg-emiw
+  date: 2026-08-02 # date of presentation
+  license: CC-BY-4.0
+  open_access: true
+  venue:
+    title: "27th Electromagnetic Induction Workshop (EMIW), St. John's, NL, Canada"
+    url: https://www.emiw.org/emiw2026/
+  keywords:
+    - controlled-source electromagnetics
+    - physical properties
+    - numerical simulations
+  abbreviations:
+    EM: electromagnetics
+  thumbnail: thumbnail.png
+  banner: banner_blurred.png
+  numbering:
+    headings: true
+  bibliography: geo.bib
+  exclude:
+    - Heagy_Oldenburg_casing.tex
+site:
+  template: article-theme
+  actions:
+    - title: pdf
+      url: ./Heagy_Oldenburg_casing.pdf
+      static: true
+    - title: slides
+      url: ./02O04-Heagy.pdf
+      static: true

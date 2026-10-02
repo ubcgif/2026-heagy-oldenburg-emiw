@@ -7,6 +7,5 @@ Extended abstract and slides for
 
 ## Layout
 
-- `abstract/`: the extended abstract (LaTeX source, `.docx`, and `.pdf`).
-- `02O04-Heagy.{pdf,pptx}`: the talk.
-- `Heagy_Oldenburg_casing.pdf`: related paper.
+- `abstract/`: the extended abstract (`Heagy_Oldenburg_casing.{tex,pdf}`) and the talk
+  (`02O04-Heagy.{pdf,pptx}`), set up as a [MyST](https://mystmd.org) site.
