@@ -38,12 +38,10 @@ project:
   bibliography: geo.bib
   exclude:
     - Heagy_Oldenburg_casing.tex
+  downloads:
+    - title: pdf
+      url: Heagy_Oldenburg_casing.pdf
+    - title: slides
+      url: 02O04-Heagy.pdf
 site:
   template: article-theme
-  actions:
-    - title: pdf
-      url: ./Heagy_Oldenburg_casing.pdf
-      static: true
-    - title: slides
-      url: ./02O04-Heagy.pdf
-      static: true
